@@ -8,7 +8,7 @@ int main()
     setlocale(0, "UK-UA.1251");
 
     int n, id;
-    string name;
+    string name, list = "";
 
     cout << "Введіть кількість одиниць обладнання: ";
     cin >> n;
@@ -21,9 +21,11 @@ int main()
         cout << "Введіть назву обладнання: ";
         getline(cin >> ws, name);
 
-        cout << "Ідентифікатор: " << id << endl;
-        cout << "Назва: " << name << endl;
+        list += to_string(id) + " - " + name + "\n";
     }
+
+    cout << "\nПерелік лабораторного обладнання:\n";
+    cout << list;
 
     return 0;
 }
